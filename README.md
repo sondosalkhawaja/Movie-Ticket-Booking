@@ -1,6 +1,6 @@
 # Movie Ticket Booking System
 
-This project, developed by two students, aims to create a backend system for a movie ticket booking platform. It allows users to search for movies, book tickets, make payments, and view their booking history. The project is built using Java and the Spring Boot framework.
+This project, aims to create a backend system for a movie ticket booking platform. It allows users to search for movies, book tickets, make payments, and view their booking history. The project is built using Java and the Spring Boot framework.
 
 ## Features
 * **Browse Movies**: View a list of available movies.
