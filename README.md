@@ -1,31 +1,32 @@
-# Movie-Ticket-Booking-Project
-This is a project created by two students with a goal to develop a backend system for a movie ticket booking platform that allows users to search for movies, book tickets, make payment and view booking history. The project is built using Java and Spring Boot framework.
+# Movie Ticket Booking System
+
+This project, developed by two students, aims to create a backend system for a movie ticket booking platform. It allows users to search for movies, book tickets, make payments, and view their booking history. The project is built using Java and the Spring Boot framework.
 
 ## Features
-* Browse Movies: Users can view a list of available movies.
-* Search and Filter: Users can search for movies based on title, date, location, genre and movie ID.
-* Movie Details: Users can view detailed information about a specific movie, including title, director, description, genre, date, location, total seats, available seats, and price of ticket.
-* Booking Tickets: Users can book tickets for a movie by specifying the movie ID, quantity of tickets, and total price.
-* Booking History: Users can view their booking history, which includes details of movies they have booked, such as title, director, description, genre, date, location, booked tickets, and total price.
-* Add/Delete/Update Movies: Admin users can add new movies, delete existing movies, and update movie information.
+* **Browse Movies**: View a list of available movies.
+* **Search and Filter**: Search for movies by title, date, location, genre, or movie ID.
+* **Movie Details**: Access detailed movie information such as title, director, description, genre, date, location, total seats, available seats, and ticket price.
+* **Book Tickets**: Book tickets by specifying the movie ID, quantity, and total price.
+* **Booking History**: View a history of your bookings, including movie details, number of tickets booked, and total price.
+* **Admin Functions**: Admin users can add, delete, or update movie details.
 
 ## Technologies
-Java,
-Spring Boot,
-Spring Data JPA,
-Postman,
-PostgreSQL Database and
-Docker
+- Java
+- Spring Boot
+- Spring Data JPA
+- Postman
+- PostgreSQL
+- Docker
 
 ## API Endpoints
-* GET /movie: Get a list of movies.
-* GET /movie/{id}: Get detailed information about a specific movie.
-* GET /movie?genre=Drama: Get a list of movies based on genre.
-* GET /movie?date=2024-05-10: Get a list of movies based on date.
-* GET /movie?title=Whiplash: Get a list of movies based on title.
-* GET /movie?location=Cineplexx: Get a list of movies based on location.
-* GET /movie/booking/history: Get booking history.
-* POST /movie: Add a new movie.
-* POST /movie/booking/{movieId}/{tickets}/{payment}: Create a new booking.
-* DELETE /movie/{movieId}: Delete a movie.
-* PUT /movie/{movieId}: Update movie information.
+* **GET /movie**: Retrieve a list of all movies.
+* **GET /movie/{id}**: Get detailed information about a specific movie.
+* **GET /movie?genre=Drama**: Get movies filtered by genre.
+* **GET /movie?date=2024-05-10**: Get movies available on a specific date.
+* **GET /movie?title=Whiplash**: Get movies filtered by title.
+* **GET /movie?location=Cineplexx**: Get movies available at a specific location.
+* **GET /movie/booking/history**: Retrieve the booking history of the user.
+* **POST /movie**: Add a new movie.
+* **POST /movie/booking/{movieId}/{tickets}/{payment}**: Create a new booking.
+* **DELETE /movie/{movieId}**: Delete an existing movie.
+* **PUT /movie/{movieId}**: Update movie details.
