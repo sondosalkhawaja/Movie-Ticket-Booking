@@ -16,7 +16,7 @@ This project, aims to create a backend system for a movie ticket booking platfor
 - Spring Data JPA
 - Postman
 - PostgreSQL
-- Docker
+- Docker & Database
 
 ## API Endpoints
 * **GET /movie**: Retrieve a list of all movies.
